@@ -1,0 +1,7 @@
+{
+  "projectName": "Flag Shader",
+  "description": "3D flag with a wave movement shader using Three.js and React Three Fiber.",
+  "date": "2026-04-06",
+  "technologies": "Three.js / React.js / GLSL",
+  "isInteractive": true
+}
