@@ -30,8 +30,8 @@ export default function FlagPageClient({ projectName, description, technologies,
         controls={<FlagControls {...props} onChange={update} />}
       />
       <Suspense fallback={<SceneLoader />}>
-        {/* <Scene flagProps={props} /> */}
-        <Scene />
+        <Scene flagProps={props} />
+        {/* <Scene /> */}
       </Suspense>
     </>
   );
