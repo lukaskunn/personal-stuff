@@ -4,7 +4,7 @@ import { useGLTF, OrbitControls } from "@react-three/drei";
 import { Mesh } from "three";
 import { useThree } from "@react-three/fiber";
 import useKeyPress from "@/components/hooks/listenUserKeyPress";
-import { type KeyboardProps } from "./KeyboardControls";
+import { type KeyboardProps } from "./KeyboardPageClient";
 
 const Model = ({ keyboardProps }: { keyboardProps: KeyboardProps }) => {
   const { keyColor, accentColor } = keyboardProps;
@@ -16,7 +16,7 @@ const Model = ({ keyboardProps }: { keyboardProps: KeyboardProps }) => {
   const key6ref = React.useRef<Mesh>(null);
   const spaceBarRef = React.useRef<Mesh>(null);
 
-  const { nodes, materials } = useGLTF("/my-stuff/assets/medias/small_keyboard_2.glb");
+  const { nodes, materials } = useGLTF("/assets/medias/small_keyboard_2.glb");
   const { viewport } = useThree();
 
   const pressKey = (keyIndex: number) => {

@@ -6,13 +6,13 @@ import {
 } from "@react-three/drei";
 import * as THREE from "three";
 import { useThree, useFrame } from "@react-three/fiber";
-import { type SimpleItemsProps } from "./SimpleItemsControls";
+import { type SimpleItemsProps } from "./SimpleItemsPageClient";
 
 const Model = ({ simpleItemsProps }: { simpleItemsProps: SimpleItemsProps }) => {
   const torusRef = React.useRef<THREE.Mesh>(null);
   const cubeRef = React.useRef<THREE.Mesh>(null);
   const sphereRef = React.useRef<THREE.Mesh>(null);
-  const { nodes } = useGLTF("/my-stuff/assets/medias/simple_items.glb");
+  const { nodes } = useGLTF("/assets/medias/simple_items.glb");
   const { viewport } = useThree();
 
   const { rotationSpeed, sphereColor, cubeWireframe, sphereWireframe,

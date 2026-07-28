@@ -2,37 +2,30 @@
 
 import { Suspense } from "react";
 import dynamic from "next/dynamic";
-import SideMenu from "@/components/SideMenu";
+import ProjectPageClient from "@/components/ProjectPageClient";
 import SceneLoader from "@/components/SceneLoader";
-import AsciiControls, { type AsciiProps } from "./AsciiControls";
-import { useControls } from "@/components/hooks/useControls";
-import type { SideMenuInfoProps } from "@/types/project";
+import type { ProjectInfoType } from "@/types/project";
 
 const Scene = dynamic(() => import("./Scene"), { ssr: false });
 
-export default function AsciiPageClient({ projectName, description, technologies, slug, inspirationLink, inspirationText }: SideMenuInfoProps) {
-  const [props, update] = useControls<AsciiProps>({
-    density: "Ñ@#WMB%$&O08GCLft1i;:,. ",
-    fontSize: 54,
-    cellSize: 9,
-    color: "#ffffff",
-    invert: true,
-  });
+export type AsciiProps = {
+  density: string;
+  fontSize: number;
+  cellSize: number;
+  color: string;
+  invert: boolean;
+};
 
+type Props = { info: ProjectInfoType };
+
+export default function AsciiPageClient({ info }: Props) {
   return (
-    <>
-      <SideMenu
-        projectName={projectName}
-        description={description}
-        technologies={technologies}
-        slug={slug}
-        inspirationLink={inspirationLink}
-        inspirationText={inspirationText}
-        controls={<AsciiControls {...props} onChange={update} />}
-      />
-      <Suspense fallback={<SceneLoader />}>
-        <Scene asciiProps={props} />
-      </Suspense>
-    </>
+    <ProjectPageClient<AsciiProps> info={info}>
+      {(props) => (
+        <Suspense fallback={<SceneLoader />}>
+          <Scene asciiProps={props} />
+        </Suspense>
+      )}
+    </ProjectPageClient>
   );
 }
