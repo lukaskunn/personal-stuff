@@ -1,0 +1,24 @@
+{
+  "slug": "shader-patterns",
+  "projectName": "Shader Patterns",
+  "description": "Playground for practicing GLSL patterns from the Three.js Journey course. Pick a pattern in the controls.",
+  "date": "2026-12-03",
+  "technologies": "Three.js / React.js / GLSL",
+  "isInteractive": false,
+  "controls": [
+    {
+      "type": "select",
+      "key": "pattern",
+      "label": "Pattern",
+      "default": "whiteGradientVerticalInverted",
+      "options": [
+        { "value": "simple_vUv", "label": "Simple vUv" },
+        { "value": "simple_vUv_2", "label": "Simple vUv 2" },
+        { "value": "whiteGradient", "label": "White Gradient" },
+        { "value": "whiteGradientVertical", "label": "White Gradient Vertical" },
+        { "value": "whiteGradientVerticalInverted", "label": "White Gradient Vertical Inverted" },
+        { "value": "whiteSmallGradientVertical", "label": "White Small Gradient Vertical" }
+      ]
+    }
+  ]
+}
