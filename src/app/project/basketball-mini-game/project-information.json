@@ -1,0 +1,15 @@
+{
+  "slug": "basketball-mini-game",
+  "projectName": "Basketball Mini Game",
+  "description": "Small basketball mini game: place the ball, shoot it and try to score. Built with Three.js and a Blender model.",
+  "date": "2026-12-02",
+  "technologies": "Three.js / React.js / Blender",
+  "tags": ["Game", "Interactive"],
+  "isInteractive": true,
+  "flagText": "Left-drag to move the ball, hold right-click to aim, scroll to rotate",
+  "controls": [
+    { "type": "slider", "key": "power", "label": "Max power", "default": 20, "min": 4, "max": 40, "step": 0.1 },
+    { "type": "slider", "key": "gravity", "label": "Gravity", "default": 9.8, "min": 2, "max": 20, "step": 0.1 },
+    { "type": "button", "label": "Reset score", "actionId": "reset-score" }
+  ]
+}
