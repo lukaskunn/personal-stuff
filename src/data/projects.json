@@ -1,5 +1,20 @@
 [
   {
+    "projectName": "Flag Shader",
+    "description": "3D flag with a wave movement shader using Three.js and React Three Fiber",
+    "url": "flag-shader",
+    "cardImage": "flag-shader.png",
+    "technologies": [
+      "Three.js",
+      "React",
+      "GLSL"
+    ],
+    "tags": [
+      "Shader",
+      "Animation"
+    ]
+  },
+  {
     "projectName": "Unknown Pleasures Wave",
     "description": "Animated recreation of the iconic Joy Division Unknown Pleasures pulsar radio wave artwork",
     "url": "unknown-pleasures-wave",
