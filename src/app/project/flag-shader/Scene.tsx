@@ -3,7 +3,12 @@
 import { Canvas } from "@react-three/fiber";
 import { Environment } from "@react-three/drei";
 import Model from "./Model";
-import type { FlagProps } from "./FlagControls";
+
+export type FlagProps = {
+  waveSpeed: number;
+  waveAmplitude: number;
+  waveFrequency: number;
+};
 
 export default function Scene({ flagProps }: { flagProps: FlagProps }) {
 // export default function Scene() {

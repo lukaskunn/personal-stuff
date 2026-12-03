@@ -1,7 +1,13 @@
 {
+  "slug": "flag-shader",
   "projectName": "Flag Shader",
   "description": "3D flag with a wave movement shader using Three.js and React Three Fiber.",
   "date": "2026-04-06",
   "technologies": "Three.js / React.js / GLSL",
-  "isInteractive": true
+  "isInteractive": true,
+  "controls": [
+    { "type": "slider", "key": "waveSpeed", "label": "Wave Speed", "default": 1.5, "min": 0, "max": 5, "step": 0.1 },
+    { "type": "slider", "key": "waveAmplitude", "label": "Wave Amplitude", "default": 0.3, "min": 0, "max": 2, "step": 0.05 },
+    { "type": "slider", "key": "waveFrequency", "label": "Wave Frequency", "default": 3, "min": 0, "max": 10, "step": 0.1 }
+  ]
 }

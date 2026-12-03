@@ -4,7 +4,7 @@ import React, { useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import * as THREE from "three";
-import type { FlagProps } from "./FlagControls";
+import type { FlagProps } from "./Scene";
 import vertexShader from "./vertex.glsl";
 import fragmentShader from "./fragment.glsl";
 
