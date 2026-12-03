@@ -1,5 +1,20 @@
 [
   {
+    "projectName": "Basketball Mini Game",
+    "description": "Small basketball mini game: place the ball, shoot and score. Three.js with a Blender model.",
+    "url": "basketball-mini-game",
+    "cardImage": "basketball-mini-game.gif",
+    "technologies": [
+      "Three.js",
+      "React",
+      "Blender"
+    ],
+    "tags": [
+      "Interactive",
+      "Game"
+    ]
+  },
+  {
     "projectName": "Unknown Pleasures Wave",
     "description": "Animated recreation of the iconic Joy Division Unknown Pleasures pulsar radio wave artwork",
     "url": "unknown-pleasures-wave",
